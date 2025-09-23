@@ -1,25 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+   import React, { useState,useEffect } from "react";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+   const App =()=>{
+      const [counter,setCounter]=useState(0)
 
-export default App;
+      useEffect(()=> {
+         
+      },[])
+      const minusClick=()=>{
+            // setCounter(counter-1);
+            // setCounter(counter-1);
+            setCounter((prev)=>prev-1)
+            setCounter((prev) => prev - 1)
+
+      }
+      const plusClick=()=>{
+           setCounter((next)=>next+1)
+      }
+    return (
+      <>
+      <h1>This is my number {counter}</h1>
+      <button onClick={minusClick}>MINUS</button>
+      <button onClick={plusClick}>PLUS</button>
+      </>
+    )
+   }
+
+   export default App
